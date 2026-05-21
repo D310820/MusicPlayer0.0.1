@@ -6,12 +6,16 @@
 //
 
 import SwiftUI
+import CoreData
 
 @main
-struct MusicPlayer0_0_1App: App {
+struct MusicPlayerApp: App {
+    let persistenceController = PersistenceController.shared
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            LoginView()
+                .environment(\.managedObjectContext, persistenceController.container.viewContext)
         }
     }
 }
