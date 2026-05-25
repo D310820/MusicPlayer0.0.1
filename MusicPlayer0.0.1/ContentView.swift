@@ -4,6 +4,7 @@
 //
 //  Created by Jose Daniel Espinoza Gomez on 21/05/26.
 import SwiftUI
+import Convinate
 
 struct ContentView: View {
     @StateObject private var viewModel = SongViewModel()
